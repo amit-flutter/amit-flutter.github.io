@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Quadra</title>
+<meta name="description" content="Privacy policy for Quadra (com.amitflutter.quadra). Quadra collects no data and makes no network requests.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head wrap">
+  <a class="brand" href="../index.html">
+    <span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    amit.flutter
+  </a>
+  <h1>Privacy Policy for Quadra</h1>
+  <p class="meta">
+    <span class="pill">Last updated: 29 December 2026</span>
+    <span class="pill mute">Effective: 29 December 2026</span>
+  </p>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="lede">Quadra is a task prioritiser that runs entirely on your phone. It does not
+  collect, transmit, sell or share any personal data. There is no account, no server, and
+  no analytics.</p>
+
+  <div class="callout">
+    <span class="callout-title">The short version</span>
+    <p>Quadra cannot send your data anywhere, because it cannot connect to the internet at all.
+    The app does not request the <code>android.permission.INTERNET</code> permission &mdash; and it
+    asks you for <strong>no permissions at all</strong>: no storage, no location, no camera, no
+    contacts. You can check this yourself in Android&rsquo;s app settings. Everything you type stays
+    in a database file on your own device.</p>
+  </div>
+
+  <table class="facts">
+    <tbody>
+      <tr><th>App</th><td>Quadra &mdash; Do &middot; Decide &middot; Delegate &middot; Delete</td></tr>
+      <tr><th>Package name</th><td><code>com.amitflutter.quadra</code></td></tr>
+      <tr><th>Developer</th><td>amit.flutter (an individual developer)</td></tr>
+      <tr><th>Contact</th><td><a href="mailto:amit.flutter.pro@gmail.com">amit.flutter.pro@gmail.com</a></td></tr>
+      <tr><th>Personal data collected</th><td>None</td></tr>
+      <tr><th>Data shared with third parties</th><td>None</td></tr>
+    </tbody>
+  </table>
+
+  <h2>1. What data Quadra collects</h2>
+  <p><strong>None.</strong> Quadra does not ask for your name, email address, phone number or
+  location. It has no sign-in and no user accounts. It does not read your contacts, your files,
+  your camera or your microphone &mdash; its release build asks you to grant no permissions at all.</p>
+  <p class="fineprint">For completeness: the build does contain one internal entry,
+  <code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>, which the Android support libraries add
+  automatically to every modern app. It is a signature-level permission the app grants to itself so
+  that its own internal messages are not readable by other apps. It gives Quadra no access to
+  anything, it is never shown to you, and there is nothing to approve.</p>
+
+  <h2>2. What Quadra stores on your device</h2>
+  <p>Quadra saves two things, and both stay on your phone:</p>
+  <ul>
+    <li><strong>Your tasks</strong> &mdash; the text you type and which quadrant you put it in, kept in
+    an SQLite database inside the app's own private storage.</li>
+    <li><strong>Your theme preference</strong> &mdash; light or dark, kept in Android SharedPreferences.</li>
+  </ul>
+  <p>This data is never uploaded. I have no way to see it. No copy of it exists outside your device
+  unless you make one yourself.</p>
+
+  <h2>3. How the data is used</h2>
+  <p>Only to show you your own tasks when you open the app. There is no other use &mdash; no profiling,
+  no personalisation, no advertising, no training of any model.</p>
+
+  <h2>4. Sharing and disclosure</h2>
+  <p>Nothing is shared, because nothing leaves your device. Quadra contains no analytics SDK, no
+  crash-reporting SDK, no advertising SDK and no third-party service that collects data. There is
+  no backend server to disclose anything from, and no data is sold or transferred to anyone for
+  any purpose.</p>
+
+  <h2>5. Network activity</h2>
+  <p>Quadra makes no network requests of any kind. The one and only outbound action in the app is
+  this: if you tap <em>Privacy Policy</em>, <em>Terms of Service</em> or <em>Rate on Play</em> in
+  Settings, Quadra hands the link to Android, which opens it in your own browser or in the Play
+  Store app. That is a normal link tap. Quadra does not fetch the page itself, and once the link
+  is handed over, whatever happens next is governed by the privacy policy of the browser or
+  app that opens it.</p>
+
+  <h2>6. Retention and deletion</h2>
+  <p>Your tasks stay on your device until you remove them. You are always in control:</p>
+  <ul>
+    <li>Delete a single task inside the app at any time.</li>
+    <li>Use <strong>Delete all data</strong> in Settings to erase every task at once.</li>
+    <li>Uninstall Quadra &mdash; Android removes the app's storage, and all data goes with it.</li>
+  </ul>
+  <p>Because I never receive your data, there is nothing for me to delete on your behalf and no
+  retention period on my side.</p>
+
+  <h2>7. Your rights</h2>
+  <p>Privacy laws such as the GDPR and India's Digital Personal Data Protection Act give you rights
+  to access, correct, export or delete personal data a developer holds about you. I hold none, so
+  there is nothing to request from me. You exercise all of these rights directly, on your device,
+  using the controls above. If you would still like to ask about this, please write to me &mdash;
+  the address is below.</p>
+
+  <h2>8. Children</h2>
+  <p>Quadra is not directed at children and collects no data from anyone, children included. Because
+  no personal information is ever gathered, obligations under COPPA and the GDPR rules on children's
+  data do not arise. If you believe otherwise, please contact me.</p>
+
+  <h2>9. Security</h2>
+  <p>Your data sits in the app's private storage area, which Android keeps isolated from other apps.
+  Keeping your device locked and up to date is the best protection for it. Since nothing is
+  transmitted, there is no transfer to intercept and no server of mine that could be breached.</p>
+
+  <h2>10. Changes to this policy</h2>
+  <p>If Quadra ever changes in a way that affects this policy, I will update this page and change
+  the "Last updated" date at the top. Material changes will also be noted in the app's release
+  notes on Google Play. The current version always lives at this URL.</p>
+
+  <h2>11. Contact</h2>
+  <p>Questions about privacy in Quadra? Write to
+  <a href="mailto:amit.flutter.pro@gmail.com">amit.flutter.pro@gmail.com</a>.
+  Quadra is made and maintained by one person, so the reply comes from me.</p>
+
+  <hr>
+  <a class="back" href="../index.html">Back to all apps</a>
+
+</main>
+
+<footer class="site-foot">
+  <span>&copy; 2026 amit.flutter</span>
+  <nav>
+    <a href="terms.html">Terms of Service</a>
+    <a href="../index.html">All apps</a>
+  </nav>
+</footer>
+
+</body>
+</html>
