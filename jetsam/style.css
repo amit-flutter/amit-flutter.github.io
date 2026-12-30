@@ -1,0 +1,372 @@
+/* ==========================================================================
+   Jetsam — policy pages stylesheet
+   Single file. No frameworks, no webfonts, no JS, no network requests.
+
+   SCOPING RULE
+   ------------
+   This file is served from the same origin as a personal portfolio, so every
+   rule in it is scoped to the `.jtsm` root class. Nothing here selects a bare
+   element, and no custom property is declared on `:root`. The pages that use
+   this file carry `class="jtsm"` on <body>; any page that does not is
+   untouched by this stylesheet.
+
+   If you add a rule, it must begin with `.jtsm` or `body.jtsm`. No exceptions.
+   ========================================================================== */
+
+body.jtsm {
+  /* Palette — deliberately blue/slate. No red-dominant branding, so that
+     nothing here reads as YouTube's mark. */
+  --bg:        #FBFBFD;
+  --surface:   #FFFFFF;
+  --text:      #16181D;
+  --text-soft: #51565F;
+  --text-mute: #797F8A;
+  --rule:      #E3E5EA;
+  --accent:    #0A66D6;
+  --accent-bg: #EDF4FE;
+  --warn:      #B06A00;
+  --shadow:    0 1px 2px rgba(16, 18, 23, .05), 0 8px 24px -12px rgba(16, 18, 23, .14);
+
+  --measure: 65ch;
+  --radius: 14px;
+
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+          Arial, "Noto Sans", sans-serif;
+  --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
+          "Liberation Mono", monospace;
+
+  color-scheme: light dark;
+
+  margin: 0;
+  padding: 0 clamp(1.15rem, 5vw, 2rem) 5rem;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+@media (prefers-color-scheme: dark) {
+  body.jtsm {
+    --bg:        #0E1014;
+    --surface:   #16191F;
+    --text:      #ECEEF2;
+    --text-soft: #B4BAC4;
+    --text-mute: #8A919C;
+    --rule:      #272B33;
+    --accent:    #6AA9FF;
+    --accent-bg: #16233A;
+    --warn:      #FFBE45;
+    --shadow:    0 1px 2px rgba(0, 0, 0, .4), 0 8px 24px -12px rgba(0, 0, 0, .7);
+  }
+}
+
+.jtsm *,
+.jtsm *::before,
+.jtsm *::after { box-sizing: border-box; }
+
+@media (prefers-reduced-motion: reduce) {
+  .jtsm * { animation: none !important; transition: none !important; }
+}
+
+.jtsm .wrap {
+  max-width: var(--measure);
+  margin: 0 auto;
+}
+
+/* ---------- Skip link ---------- */
+.jtsm .skip {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--surface);
+  color: var(--text);
+  padding: .6rem 1rem;
+  border-radius: 0 0 var(--radius) 0;
+  z-index: 10;
+}
+.jtsm .skip:focus { left: 0; }
+
+/* ---------- Header ---------- */
+.jtsm .site-head { padding: clamp(2.5rem, 9vw, 4.5rem) 0 0; }
+
+.jtsm .brand {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  text-decoration: none;
+  color: inherit;
+  font-weight: 650;
+  letter-spacing: -.012em;
+  font-size: 1.0625rem;
+}
+
+/* The developer mark, drawn in CSS. Not a product logo. */
+.jtsm .mark {
+  display: grid;
+  grid-template-columns: repeat(2, 9px);
+  grid-template-rows: repeat(2, 9px);
+  gap: 3px;
+  flex: none;
+}
+.jtsm .mark i {
+  display: block;
+  border-radius: 2.5px;
+  background: var(--accent);
+}
+.jtsm .mark i:nth-child(2) { opacity: .72; }
+.jtsm .mark i:nth-child(3) { opacity: .52; }
+.jtsm .mark i:nth-child(4) { opacity: .34; }
+
+/* ---------- Typography ---------- */
+.jtsm h1 {
+  font-size: clamp(1.85rem, 6vw, 2.5rem);
+  line-height: 1.17;
+  letter-spacing: -.028em;
+  font-weight: 700;
+  margin: 1.6rem 0 .5rem;
+  text-wrap: balance;
+}
+
+.jtsm h2 {
+  font-size: 1.1875rem;
+  line-height: 1.35;
+  letter-spacing: -.012em;
+  font-weight: 650;
+  margin: 2.6rem 0 .55rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
+
+.jtsm h3 {
+  font-size: 1.0625rem;
+  font-weight: 650;
+  letter-spacing: -.008em;
+  margin: 1.8rem 0 .4rem;
+}
+
+.jtsm p { margin: 0 0 1.05rem; }
+
+.jtsm .lede {
+  font-size: 1.1875rem;
+  line-height: 1.6;
+  color: var(--text-soft);
+  margin-bottom: 1.6rem;
+  text-wrap: pretty;
+}
+
+.jtsm ul,
+.jtsm ol {
+  margin: 0 0 1.15rem;
+  padding-left: 1.3rem;
+}
+.jtsm li { margin-bottom: .4rem; }
+.jtsm li::marker { color: var(--text-mute); }
+
+.jtsm strong { font-weight: 650; }
+
+.jtsm code {
+  font-family: var(--mono);
+  font-size: .875em;
+  background: var(--accent-bg);
+  color: var(--text);
+  padding: .14em .42em;
+  border-radius: 5px;
+  word-break: break-word;
+}
+
+.jtsm a {
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
+}
+.jtsm a:hover { text-decoration-thickness: 2px; }
+
+.jtsm a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.jtsm hr {
+  border: 0;
+  border-top: 1px solid var(--rule);
+  margin: 2.5rem 0;
+}
+
+/* ---------- Meta / dates ---------- */
+.jtsm .meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem .9rem;
+  font-size: .875rem;
+  color: var(--text-mute);
+  margin: 0 0 2.2rem;
+}
+
+.jtsm .pill {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: .28rem .75rem;
+  font-size: .8125rem;
+  line-height: 1.5;
+  color: var(--text-soft);
+}
+.jtsm .pill::before {
+  content: "";
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex: none;
+}
+.jtsm .pill.mute::before { background: var(--text-mute); }
+.jtsm .pill.warn::before { background: var(--warn); }
+
+/* ---------- Callout ---------- */
+.jtsm .callout {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 1.1rem 1.25rem;
+  margin: 1.6rem 0 1.9rem;
+  box-shadow: var(--shadow);
+}
+.jtsm .callout p:last-child { margin-bottom: 0; }
+.jtsm .callout .callout-title {
+  font-weight: 650;
+  letter-spacing: -.01em;
+  margin-bottom: .35rem;
+  display: block;
+}
+.jtsm .callout.warn { border-left-color: var(--warn); }
+
+/* ---------- Facts table ---------- */
+.jtsm .facts {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.2rem 0 1.9rem;
+  font-size: .9375rem;
+}
+.jtsm .facts th,
+.jtsm .facts td {
+  text-align: left;
+  vertical-align: top;
+  padding: .62rem .6rem .62rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.jtsm .facts th {
+  font-weight: 600;
+  color: var(--text-soft);
+  width: 42%;
+}
+.jtsm .facts tr:last-child th,
+.jtsm .facts tr:last-child td { border-bottom: 0; }
+
+@media (max-width: 29rem) {
+  .jtsm .facts th,
+  .jtsm .facts td { display: block; width: auto; border-bottom: 0; padding: 0; }
+  .jtsm .facts th {
+    padding-top: .9rem;
+    font-size: .8125rem;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+  }
+  .jtsm .facts td { padding-bottom: .65rem; border-bottom: 1px solid var(--rule); }
+}
+
+/* ---------- Data-flow table ---------- */
+.jtsm .flow {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.2rem 0 1.9rem;
+  font-size: .9375rem;
+}
+.jtsm .flow th,
+.jtsm .flow td {
+  text-align: left;
+  vertical-align: top;
+  padding: .6rem .75rem .6rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.jtsm .flow thead th {
+  font-size: .8125rem;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--text-mute);
+  font-weight: 600;
+}
+
+@media (max-width: 34rem) {
+  .jtsm .flow,
+  .jtsm .flow tbody,
+  .jtsm .flow tr,
+  .jtsm .flow td { display: block; width: auto; }
+  .jtsm .flow thead { display: none; }
+  .jtsm .flow tr {
+    border-bottom: 1px solid var(--rule);
+    padding: .7rem 0;
+  }
+  .jtsm .flow td { border-bottom: 0; padding: .1rem 0; }
+  .jtsm .flow td:first-child { font-weight: 650; }
+}
+
+/* ---------- Back link ---------- */
+.jtsm .back {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  font-size: .9375rem;
+  color: var(--text-soft);
+  text-decoration: none;
+  margin-top: .25rem;
+}
+.jtsm .back:hover { color: var(--accent); }
+.jtsm .back::before { content: "\2190"; }
+
+/* ---------- Footer ---------- */
+.jtsm .site-foot {
+  max-width: var(--measure);
+  margin: 3.5rem auto 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+  color: var(--text-mute);
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem .9rem;
+  align-items: center;
+  justify-content: space-between;
+}
+.jtsm .site-foot > * { font-size: .875rem; }
+.jtsm .site-foot nav { display: flex; flex-wrap: wrap; gap: .9rem; }
+
+/* ---------- Fine print ---------- */
+.jtsm .fineprint {
+  font-size: .875rem;
+  color: var(--text-soft);
+  border-left: 2px solid var(--rule);
+  padding-left: .9rem;
+  margin-top: .75rem;
+}
+
+/* ---------- Print ---------- */
+@media print {
+  body.jtsm {
+    --bg: #fff; --surface: #fff; --text: #000; --text-soft: #333; --rule: #ccc;
+    font-size: 11pt;
+    padding: 0;
+  }
+  .jtsm .back,
+  .jtsm .skip,
+  .jtsm .site-foot nav { display: none; }
+  .jtsm a { color: #000; text-decoration: underline; }
+  .jtsm .callout { box-shadow: none; }
+}

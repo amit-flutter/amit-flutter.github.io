@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Jetsam</title>
+<meta name="description" content="Privacy policy for Jetsam (com.amitflutter.jetsam). Jetsam reads videos on your device and uploads the ones you choose to your own YouTube channel. No data reaches the developer.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="jtsm">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head wrap">
+  <a class="brand" href="../index.html">
+    <span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    amit.flutter
+  </a>
+  <h1>Privacy Policy for Jetsam</h1>
+  <p class="meta">
+    <span class="pill">Last updated: 30 December 2026</span>
+    <span class="pill mute">Effective: 30 December 2026</span>
+  </p>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="lede">Jetsam lists the videos on your Android phone and uploads the ones you
+  choose to your own YouTube channel. It reads your videos, because that is what it is for.
+  It does not send them, or anything about them, to the developer. There is no Jetsam
+  server.</p>
+
+  <div class="callout">
+    <span class="callout-title">The short version, stated precisely</span>
+    <p>Jetsam <strong>reads</strong> the video files on your device, on your device.
+    It <strong>transmits</strong> a video only when you tell it to, and only to YouTube,
+    into the Google Account you signed in with. Nothing is transmitted to the developer,
+    because there is nowhere to transmit it to: Jetsam has no backend, no account system
+    and no analytics. Reading is not the same as collecting, and this policy keeps the two
+    apart throughout.</p>
+  </div>
+
+  <table class="facts">
+    <tbody>
+      <tr><th>App</th><td>Jetsam &mdash; upload phone videos to your own YouTube channel</td></tr>
+      <tr><th>Package name</th><td><code>com.amitflutter.jetsam</code></td></tr>
+      <tr><th>Developer</th><td>amit.flutter (an individual developer)</td></tr>
+      <tr><th>Contact</th><td><a href="mailto:amit.flutter.pro@gmail.com">amit.flutter.pro@gmail.com</a></td></tr>
+      <tr><th>Data received by the developer</th><td>None</td></tr>
+      <tr><th>Data sent to third parties</th><td>Your videos, to YouTube, at your instruction, under your own Google Account</td></tr>
+      <tr><th>Advertising, analytics, crash reporting</th><td>None</td></tr>
+      <tr><th>Uses YouTube API Services</th><td>Yes &mdash; YouTube Data API v3</td></tr>
+    </tbody>
+  </table>
+
+  <h2>1. Jetsam uses YouTube API Services</h2>
+  <p>Jetsam is an API Client of YouTube API Services. By using Jetsam you are also agreeing
+  to the <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of
+  Service</a>. Google's handling of your data is described in the
+  <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy
+  Policy</a>. Jetsam is not made by, affiliated with, endorsed by or sponsored by Google
+  or YouTube.</p>
+
+  <h2>2. What Jetsam accesses on your device</h2>
+  <p>Jetsam asks for one Android permission: <code>READ_MEDIA_VIDEO</code>. With it,
+  Jetsam reads:</p>
+  <ul>
+    <li><strong>The list of videos on your device</strong> &mdash; file name, size,
+    duration, date and the system media identifier of every video the Android media store
+    knows about.</li>
+    <li><strong>The contents of a video file</strong> &mdash; but only for a video you have
+    selected for upload, and only while that upload is running.</li>
+  </ul>
+  <p>Jetsam does not read your photos, your contacts, your location, your messages or your
+  microphone. It does not ask for those permissions.</p>
+
+  <h2>3. Why Jetsam needs broad video access, and not the system picker</h2>
+  <p>Android's photo picker hands an app one-off access to the items you tick in that
+  moment, and only in that moment. Jetsam's purpose is the opposite of a one-off: it keeps
+  a <strong>persistent library</strong> of every video on your phone, and remembers, across
+  sessions and across restarts, which ones are queued, which have uploaded, which failed
+  and which you have already deleted. That state is only meaningful if Jetsam can still see
+  the same library the next time you open it, including videos recorded since your last
+  visit. The picker cannot provide that: it has no listing of items you did not select,
+  and it cannot tell Jetsam that a new video appeared.</p>
+  <p>Broad access is used only to build and maintain that library. It is not used to read
+  the contents of videos you have not chosen to upload.</p>
+
+  <h2>4. What leaves your device, and where it goes</h2>
+  <table class="flow">
+    <thead>
+      <tr><th>What</th><th>Where it goes</th><th>When</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>The video file you selected, plus the title and description shown on the upload
+        screen</td>
+        <td>YouTube, into your own channel, over the YouTube Data API v3</td>
+        <td>Only when you start an upload</td>
+      </tr>
+      <tr>
+        <td>Your Google sign-in and the access token it produces</td>
+        <td>Google's own sign-in services on your device</td>
+        <td>When you sign in, and when the token is refreshed</td>
+      </tr>
+      <tr>
+        <td>Anything at all</td>
+        <td>The developer, or any server the developer controls</td>
+        <td>Never. No such server exists.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>Your video goes from your phone to Google. It does not pass through any machine the
+  developer owns, rents or can read. Once a video is on YouTube it is held by Google under
+  the Google Privacy Policy and the YouTube Terms of Service, and you manage it from your
+  own channel, in YouTube or YouTube Studio.</p>
+  <p>New uploads are set to <strong>unlisted</strong> unless you change the visibility
+  yourself before uploading. Unlisted means the video is not listed publicly or shown in
+  search, but anyone who has the link can watch it.</p>
+
+  <h2>5. Google sign-in and the single permission Jetsam asks Google for</h2>
+  <p>Jetsam signs you in with Google for one reason: to obtain your permission to upload to
+  your own YouTube channel. It requests exactly one OAuth scope:</p>
+  <p><code>https://www.googleapis.com/auth/youtube.upload</code></p>
+  <p>That scope allows Jetsam to upload a video to the channel of the account you signed in
+  with. It does not allow Jetsam to read your watch history, your subscriptions, your
+  comments, your playlists or the videos already on your channel, and Jetsam asks for no
+  scope that would.</p>
+  <p>The OAuth access token and refresh token are held by Google Play services and the
+  Google sign-in libraries in Jetsam's own private storage on your device. They are never
+  transmitted to the developer. Jetsam's use of information received from Google APIs
+  follows the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google
+  API Services User Data Policy</a>, including its Limited Use requirements.</p>
+
+  <h2>6. What Jetsam stores on your device</h2>
+  <p>Jetsam keeps one SQLite database inside its own private app storage. It holds metadata
+  only, never a copy of a video:</p>
+  <ul>
+    <li>File name, file size, duration and the device media identifier of each video.</li>
+    <li>Upload state &mdash; not started, queued, uploading, uploaded, failed.</li>
+    <li>The YouTube video ID returned for a successful upload, so the app can show you the
+    video it made.</li>
+    <li>Whether the local original has been deleted, and when.</li>
+  </ul>
+  <p>Nothing in that database is uploaded. The developer has no copy of it and no way to
+  obtain one.</p>
+
+  <h2>7. Deleting the original from your phone</h2>
+  <p>Jetsam can delete an uploaded video from your device to free space. This is always a
+  separate, explicit step:</p>
+  <ul>
+    <li>Jetsam offers deletion only after YouTube has confirmed that the video has finished
+    processing.</li>
+    <li>You must confirm the deletion. Jetsam never deletes a file on its own.</li>
+    <li>Android then performs the deletion, and may show its own confirmation as well.</li>
+  </ul>
+  <div class="callout warn">
+    <span class="callout-title">Deletion cannot be undone</span>
+    <p>A deleted file is gone from your device. Jetsam keeps no copy and cannot restore it.
+    The only remaining copy is the one on your YouTube channel, which is subject to
+    Google's terms and to anything you later do to that channel. Please treat deletion as
+    permanent.</p>
+  </div>
+
+  <h2>8. What Jetsam does not do</h2>
+  <ul>
+    <li>No advertising, and no advertising SDK. Jetsam does not use the Android advertising
+    ID.</li>
+    <li>No analytics, no telemetry, no crash reporting, no attribution SDK.</li>
+    <li>No tracking across apps, sites or devices. No profiles, no personalisation.</li>
+    <li>No account with the developer, no newsletter, no sign-up.</li>
+    <li>No sale or transfer of your data to anyone, for any purpose, including advertising
+    platforms and data brokers.</li>
+    <li>No use of your data to train any model.</li>
+  </ul>
+
+  <h2>9. Retention, and how to remove everything</h2>
+  <ul>
+    <li><strong>On your device:</strong> the local database stays until you clear the app's
+    storage or uninstall Jetsam. Uninstalling removes the app's private storage and
+    everything in it, including the database and the stored sign-in. Your video files are
+    not touched by an uninstall.</li>
+    <li><strong>On YouTube:</strong> videos you uploaded stay on your channel until you
+    delete them there. Uninstalling Jetsam does not delete them.</li>
+    <li><strong>With the developer:</strong> nothing is held, so there is no retention
+    period and nothing to request deletion of.</li>
+  </ul>
+
+  <h2>10. Withdrawing Jetsam's access to your Google Account</h2>
+  <p>You can revoke Jetsam's permission to upload at any time, and you do not need the app
+  to do it:</p>
+  <ul>
+    <li>In Jetsam, sign out. The stored token is discarded.</li>
+    <li>Or, from any browser, open your Google Account's third-party access page at
+    <a href="https://myaccount.google.com/connections" rel="noopener">myaccount.google.com/connections</a>
+    (also reachable at
+    <a href="https://security.google.com/settings/security/permissions" rel="noopener">security.google.com/settings/security/permissions</a>),
+    select Jetsam and remove its access.</li>
+  </ul>
+  <p>Revoking access stops any further upload. It does not remove videos already uploaded;
+  delete those from your channel if you want them gone.</p>
+
+  <h2>11. Your rights</h2>
+  <p>Laws such as the GDPR and India's Digital Personal Data Protection Act give you rights
+  of access, correction, portability and erasure over personal data a company holds about
+  you. The developer of Jetsam holds none of your data, so there is nothing to request from
+  the developer. For data held by Google on your behalf, including your uploaded videos,
+  use your <a href="https://myaccount.google.com/" rel="noopener">Google Account</a>
+  controls. For the copies on your own phone, use the app and your device settings. If you
+  would still like to ask about any of this, write to the address in section 14.</p>
+
+  <h2>12. Children</h2>
+  <p>Jetsam is not directed at children and is not designed or marketed for them. It is
+  intended for people aged 13 and over who hold a Google Account that is eligible to upload
+  to YouTube, and publishing to YouTube is subject to Google's own minimum age rules. The
+  developer does not knowingly receive any personal data from anyone, children included,
+  because no personal data is received at all. If you are a parent or guardian and believe
+  a child has used Jetsam in a way that concerns you, please write to the address below.</p>
+
+  <h2>13. Security</h2>
+  <p>Jetsam's database and stored sign-in sit in the app's private storage, which Android
+  keeps isolated from other apps. Uploads use HTTPS to Google's servers. There is no
+  developer-run server to be breached, and no transfer to the developer to intercept. The
+  practical protections on your side are the usual ones: keep your device locked and
+  updated, and keep your Google Account secured.</p>
+
+  <h2>14. Changes to this policy, and contact</h2>
+  <p>If Jetsam changes in a way that affects this policy, this page is updated and the
+  "Last updated" date at the top changes with it. If a change means Jetsam would use your
+  data in a way this policy does not already describe, you will be asked to agree before
+  that use begins. The current version always lives at this URL.</p>
+  <p>Questions about privacy in Jetsam: write to
+  <a href="mailto:amit.flutter.pro@gmail.com">amit.flutter.pro@gmail.com</a>. Jetsam is
+  made and maintained by one person, so the reply comes from that person.</p>
+
+  <hr>
+  <a class="back" href="../index.html">Back to all apps</a>
+
+</main>
+
+<footer class="site-foot">
+  <span>&copy; 2026 amit.flutter</span>
+  <nav>
+    <a href="terms.html">Terms of Service</a>
+    <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a>
+    <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>
+    <a href="../index.html">All apps</a>
+  </nav>
+</footer>
+
+</body>
+</html>
