@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jetsam &mdash; upload your phone's videos to YouTube, then free the space</title>
+<meta name="description" content="Jetsam lists every video on your Android phone, uploads the ones you choose to your own YouTube channel, and then clears the originals off the device.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="jtsm">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head wrap">
+  <a class="brand" href="index.html">
+    <span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    amit.flutter
+  </a>
+  <h1>Jetsam</h1>
+  <p class="meta">
+    <span class="pill">Android app</span>
+    <span class="pill mute">Free &middot; no ads &middot; no account with the developer</span>
+  </p>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="lede">Jetsam lists every video on your Android phone, uploads the ones you
+  choose to <strong>your own YouTube channel</strong>, and then lets you delete the
+  originals to get the space back. YouTube's own mobile apps have no bulk upload &mdash;
+  that exists only on the web &mdash; and no queue that keeps going on its own.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Shows every video on the device in a gallery, with its size, length and date,
+      and remembers which ones have already been uploaded.</li>
+    <li>Uploads the ones you select to your own YouTube channel, as unlisted by default.
+      You choose; nothing is uploaded on its own.</li>
+    <li>Keeps uploading while the app is in the background or the screen is off, with a
+      notification showing how many have finished.</li>
+    <li>Once YouTube confirms a video has finished processing, offers to delete the local
+      copy so the storage comes back.</li>
+  </ul>
+
+  <h2>Why it asks for what it asks for</h2>
+
+  <div class="callout">
+    <span class="callout-title">Permission to upload to YouTube</span>
+    <p>Jetsam requests one OAuth scope and no others:</p>
+    <p><code>https://www.googleapis.com/auth/youtube.upload</code></p>
+    <p>That scope permits exactly one thing: uploading a video to the channel of the
+      account you signed in with. It does not permit reading your videos, your playlists,
+      your subscriptions, your comments or your analytics, and it does not permit deleting
+      or changing anything already on your channel. Uploading is the entire purpose of the
+      app, so it is the entire permission requested. A broader scope would grant Jetsam
+      access it has no use for.</p>
+    <p>You sign in with Google solely to establish which channel is yours. The
+      authorisation stays on your device.</p>
+  </div>
+
+  <div class="callout">
+    <span class="callout-title">Access to the videos on your device</span>
+    <p>Jetsam asks for access to the videos on the phone rather than using Android's
+      one-off picker, because it has to show a gallery that persists between sessions,
+      remember which videos it has already uploaded, resume an interrupted queue, and
+      offer to delete an original hours after it was uploaded. The picker returns a
+      selection once and grants no lasting access, so none of that is possible through
+      it.</p>
+    <p>Video files are read on the device. A file leaves the phone only when you select
+      it and tap Upload, and then only to YouTube.</p>
+  </div>
+
+  <h2>Where your data goes</h2>
+  <table class="facts">
+    <tbody>
+      <tr><th>Your videos</th><td>From your phone to YouTube, into your own account, only when you choose.</td></tr>
+      <tr><th>Which videos are uploaded</th><td>A database on your phone. Removed when you uninstall.</td></tr>
+      <tr><th>Anything at all to the developer</th><td>Never. There is no Jetsam server to send it to.</td></tr>
+    </tbody>
+  </table>
+
+  <p>Jetsam has no backend, no account system, no analytics and no advertising. It does
+  not track you, because there is nothing doing the tracking.</p>
+
+  <h2>Documents</h2>
+  <ul>
+    <li><a href="privacy.html">Privacy policy</a></li>
+    <li><a href="terms.html">Terms of use</a></li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Questions, problems or anything about your data:
+    <a href="mailto:amit.flutter.pro@gmail.com">amit.flutter.pro@gmail.com</a></p>
+
+  <p class="mute">Jetsam is not affiliated with, endorsed by or sponsored by Google or
+  YouTube. YouTube is a trademark of Google LLC.</p>
+
+</main>
+
+<footer class="wrap mute">
+  <p>&copy; 2026 amit.flutter</p>
+</footer>
+
+</body>
+</html>
